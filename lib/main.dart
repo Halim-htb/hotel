@@ -1,6 +1,7 @@
 import 'dart:ui';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
+import 'pages/profile_page.dart';
 
 // ===== Providers =====
 class NavigationProvider extends ChangeNotifier {
